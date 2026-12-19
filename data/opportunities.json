@@ -972,5 +972,513 @@
   "notes": "Part-funded by the Trust and partners.",
   "checkedOn": "2026-12-19",
   "description": "Residential and online engineering courses for Years 8–12, where young people work on real design challenges with university and industry engineers. Residential courses usually last a few days. Bursaries are available to help with the cost."
+ },
+ {
+  "slug": "crest-awards",
+  "name": "CREST Awards (Bronze & Silver)",
+  "status": "Verified",
+  "type": "Award",
+  "ages": "Discovery 10–14 · Bronze 11+ · Silver 14+ (suggested ages; all levels open to all)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Runs all year · no deadlines",
+  "deadline": null,
+  "cost": "Bronze £6 · Silver £15 per student (UK)",
+  "free": false,
+  "format": "STEM project · individual or team · school, club or home",
+  "skills": [
+   "Testing Ideas",
+   "Reaching Conclusions",
+   "Speaking & Presenting"
+  ],
+  "subjects": [
+   "science",
+   "engineering"
+  ],
+  "officialUrl": "https://www.crestawards.org/secondary-further-education/",
+  "notes": "Bronze projects take about 10 hours and are assessed by a teacher or adult; Silver about 30 hours, assessed externally.",
+  "description": "The British Science Association's national award for real STEM projects. Young people choose their own question, investigate it and present what they found, earning a Bronze (about 10 hours) or Silver (about 30 hours) award. It can be done through school, a club or at home.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "coolest-projects",
+  "name": "Coolest Projects 2027",
+  "status": "Verified",
+  "type": "Showcase",
+  "ages": "Age 18 & under",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Online showcase opens January 2027 · global celebration 23 Jun 2027",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online showcase · in-person UK event (dates to be announced)",
+  "skills": [
+   "Using Digital Tools",
+   "Designing & Building",
+   "Speaking & Presenting"
+  ],
+  "subjects": [
+   "computing"
+  ],
+  "officialUrl": "https://www.raspberrypi.org/blog/thats-a-wrap-coolest-projects-2026/",
+  "notes": "Run by the Raspberry Pi Foundation. Not a competition: every creator's project is celebrated.",
+  "description": "The Raspberry Pi Foundation's global showcase for young tech creators. Children share any project they've made with code or hardware, from games and websites to robots, in an online gallery. It's a friendly first step for any child who likes making things with technology.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "into-film-awards",
+  "name": "Into Film Awards",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 5–19, UK",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 round not yet confirmed · 2026 entries ran Oct 2025 – 23 Feb 2026",
+  "deadline": null,
+  "cost": "Free (free Into Film account)",
+  "free": true,
+  "format": "Submit a film or film review online",
+  "skills": [
+   "Generating Ideas",
+   "Working in a Team",
+   "Using Digital Tools"
+  ],
+  "subjects": [
+   "art",
+   "english"
+  ],
+  "officialUrl": "https://www.intofilm.org/awards",
+  "notes": "Categories include animation, live action, documentary and, from 2026, Best Film Review. Ceremony at ODEON Luxe Leicester Square.",
+  "description": "The UK's big awards for films made by young people, run by the education charity Into Film. Children enter short films they've made, live action, animation or documentary, or write a film review. Nominees attend a ceremony in London's Leicester Square.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "arkwright-scholarships",
+  "name": "Arkwright Engineering Scholarships",
+  "status": "Verified",
+  "type": "Scholarship",
+  "ages": "Year 11 (England & Wales), S4, Year 12 NI",
+  "years": [
+   11
+  ],
+  "keyDates": "2026–27 round: applications Dec 2026 – Jan 2027 · interviews Feb–Apr 2027 · results early May 2027",
+  "deadline": null,
+  "cost": "£45 application (state schools get two free per year)",
+  "free": false,
+  "format": "Online application through a partnered school or youth group · interview",
+  "skills": [
+   "Designing & Building",
+   "Making & Defending a Case"
+  ],
+  "subjects": [
+   "engineering"
+  ],
+  "officialUrl": "https://www.smallpeicetrust.org.uk/timeline/",
+  "notes": "Run by the Smallpeice Trust. Check the official timeline for this year's exact deadlines.",
+  "description": "Prestigious scholarships for students in Year 11 who want a future in engineering, computing or technical design. Scholars get mentoring, enrichment and financial support through their A levels. Students apply through their school, with an interview stage.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "stephen-spender-prize",
+  "name": "Stephen Spender Prize for Poetry in Translation",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "14-and-under & 18-and-under categories · school KS3 & KS4 categories",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 round not announced · 2026 ran 1 May – 31 Jul 2026",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Translate a published poem from any language into English, with a short commentary",
+  "skills": [
+   "Writing Clearly",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "languages",
+   "english"
+  ],
+  "officialUrl": "https://www.stephen-spender.org/stephen-spender-prize/",
+  "notes": "Open to young people across the UK and Ireland; individuals or schools can enter.",
+  "description": "A free poetry translation prize for young people across the UK and Ireland. Entrants translate any published poem from any language, including home languages, into English and explain their choices. A lovely opportunity for bilingual children and keen language learners.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "magistrates-mock-trial",
+  "name": "Magistrates' Court Mock Trial Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 12–14 (Years 8–9) in non-fee-paying schools, England, Wales & NI",
+  "years": [
+   8,
+   9
+  ],
+  "keyDates": "Heats Nov – June · 2026–27 applications run through schools",
+  "deadline": null,
+  "cost": "£240 school entry fee (2025–26)",
+  "free": false,
+  "format": "School team · regional heats in real courts",
+  "skills": [
+   "Making & Defending a Case",
+   "Speaking & Presenting",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "humanities"
+  ],
+  "officialUrl": "https://www.youngcitizens.org/programmes/the-magistrates-court-mock-trial-competition/",
+  "notes": "Run by Young Citizens with HM Courts & Tribunals Service.",
+  "description": "School teams take on the roles of lawyers, witnesses and magistrates in a mock trial, competing in real courtrooms. Run by the charity Young Citizens, it builds confidence, reasoning and understanding of the justice system. Ask your child's school if they enter a team.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "uk-youth-parliament",
+  "name": "UK Youth Parliament",
+  "status": "Check Date",
+  "type": "Leadership",
+  "ages": "Ages 11–18 can stand or vote",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Elections every two years, run locally · 2026 elections complete",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Stand as a candidate or vote in your local area",
+  "skills": [
+   "Speaking & Presenting",
+   "Leading Others",
+   "Making & Defending a Case"
+  ],
+  "subjects": [
+   "humanities",
+   "life-skills"
+  ],
+  "officialUrl": "https://nya.org.uk/ukyp/",
+  "notes": "Run by the National Youth Agency; elections are organised by local councils and youth services, so dates vary by area.",
+  "description": "Young people aged 11–18 elect Members of Youth Parliament to represent them locally and nationally and campaign on issues they care about. Even without standing, children can vote and take part in Make Your Mark, the UK's biggest youth vote. Check your council's website for local dates.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "dofe-bronze",
+  "name": "Duke of Edinburgh's Award (Bronze)",
+  "status": "Verified",
+  "type": "Award",
+  "ages": "From the school year you turn 14 (Year 9)",
+  "years": [
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Start any time · takes 6–18 months",
+  "deadline": null,
+  "cost": "Varies by provider (participation place plus expedition costs)",
+  "free": false,
+  "format": "Volunteering, physical, skills and an expedition · through school or a youth group",
+  "skills": [
+   "Leading Others",
+   "Bouncing Back",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "life-skills"
+  ],
+  "officialUrl": "https://www.dofe.org/do/ages/",
+  "notes": "Many schools run DofE; councils and youth groups offer it too.",
+  "description": "The well-known award where young people volunteer, take up a physical activity, learn a skill and complete an expedition. Bronze can start in the school year a child turns 14. It builds independence and resilience and is widely recognised by colleges and employers.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "esu-public-speaking",
+  "name": "ESU Public Speaking Competition",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Years 9–11 (ages 13–16) · teams",
+  "years": [
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Heats from November · grand final in May · 2026–27 registration closed",
+  "deadline": null,
+  "cost": "School registration fee",
+  "free": false,
+  "format": "School team: speaker, questioner and chair",
+  "skills": [
+   "Speaking & Presenting",
+   "Listening",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "english"
+  ],
+  "officialUrl": "https://www.esu.org/competitions/",
+  "notes": "The largest public speaking competition for schools in England and Wales. Next registration is for 2027–28.",
+  "description": "The English-Speaking Union's long-running public speaking competition for schools in England and Wales. Teams of three take the roles of speaker, questioner and chair. Registration for 2026–27 has closed, so it's one to plan for next year.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "esu-performing-shakespeare",
+  "name": "ESU Performing Shakespeare Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Years 7–9 (ages 11–14)",
+  "years": [
+   7,
+   8,
+   9
+  ],
+  "keyDates": "Heats from November · grand final in June at Shakespeare's Globe",
+  "deadline": null,
+  "cost": "School entry",
+  "free": false,
+  "format": "Performance of a Shakespeare scene or speech · school entry",
+  "skills": [
+   "Speaking & Presenting",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "english"
+  ],
+  "officialUrl": "https://www.esu.org/competitions/",
+  "notes": "Check 2026–27 registration status with the ESU.",
+  "description": "A drama and oracy competition from the English-Speaking Union for Years 7–9. Students perform Shakespeare, bringing the plays to life, and finalists perform at Shakespeare's Globe. Entered through school.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "esu-schools-mace",
+  "name": "ESU Schools' Mace Debating Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Years 7–13 (ages 11–18)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Rounds through the school year",
+  "deadline": null,
+  "cost": "School entry",
+  "free": false,
+  "format": "School debating team",
+  "skills": [
+   "Making & Defending a Case",
+   "Speaking & Presenting",
+   "Listening"
+  ],
+  "subjects": [
+   "english",
+   "humanities"
+  ],
+  "officialUrl": "https://www.esu.org/competitions/",
+  "notes": "Check 2026–27 registration status with the ESU.",
+  "description": "The English-Speaking Union's national debating competition for schools. Teams argue for and against motions through knockout rounds. It sharpens thinking, research and confidence in speaking.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ha-great-debate",
+  "name": "HA Great Debate 2027",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Years 10–13",
+  "years": [
+   10,
+   11
+  ],
+  "keyDates": "2027 competition running · regional and national rounds",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Public speaking on a historical question",
+  "skills": [
+   "Making & Defending a Case",
+   "Speaking & Presenting",
+   "Finding & Checking Sources"
+  ],
+  "subjects": [
+   "history"
+  ],
+  "officialUrl": "https://www.history.org.uk/events/categories/979/news/3886/the-great-debate-2027",
+  "notes": "Run by the Historical Association; rules and guides published for 2027.",
+  "description": "The Historical Association's public speaking competition for Years 10–13. Students answer a historical question in a short speech, linking history to a place that matters to them. Strong speakers progress through regional rounds to a national final.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "bioartattack",
+  "name": "RSB BioArtAttack (2D)",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 7–18 (age categories)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 round not announced · 2025 deadline was 3 July",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Draw or paint a favourite animal, plant or fungus",
+  "skills": [
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "art",
+   "science"
+  ],
+  "officialUrl": "https://www.rsb.org.uk/2dbioartattack",
+  "notes": "Run by the Royal Society of Biology; winners invited to an experience day at the Royal Veterinary College.",
+  "description": "The Royal Society of Biology's free drawing and painting competition. Young people draw or paint their favourite animal, plant or fungus, with categories by age. Perfect for children who love both art and nature.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "biocraft",
+  "name": "RSB BioCraft Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "All ages",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2026 round opened in Biology Week (8–18 Oct 2026) · deadline to be confirmed",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Make a biology-inspired 3D artwork from recycled or other materials and send a photo",
+  "skills": [
+   "Designing & Building",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "art",
+   "science"
+  ],
+  "officialUrl": "https://www.rsb.org.uk/biocraft-competition",
+  "notes": "Formerly BioArtAttack 3D.",
+  "description": "A free creative competition from the Royal Society of Biology. Entrants make a biology-inspired 3D model from recycled or other materials and send in a photo. A hands-on way to explore science through making.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "royal-society-book-prize",
+  "name": "Royal Society Young People's Book Prize (Judging Panels)",
+  "status": "Verified",
+  "type": "Reading Panel",
+  "ages": "Under 14s · schools, libraries and youth groups",
+  "years": [
+   7,
+   8,
+   9
+  ],
+  "keyDates": "2026 prize: panel results due Feb 2027 · next panel applications open Sept 2027",
+  "deadline": null,
+  "cost": "Free (books provided)",
+  "free": true,
+  "format": "Read the shortlist as a group and vote for the winner",
+  "skills": [
+   "Reaching Conclusions",
+   "Listening"
+  ],
+  "subjects": [
+   "science",
+   "english"
+  ],
+  "officialUrl": "https://royalsociety.org/medals-and-prizes/young-peoples-book-prize/judging-panels/",
+  "notes": "More than 11,000 young people judged the 2025 prize.",
+  "description": "Young people choose the winner of the UK's leading science book prize. Schools and youth groups apply to become judging panels, receive the shortlisted books, and vote. A great way to get children reading about science.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "fcdo-next-generation-economics",
+  "name": "FCDO Next Generation Economics Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 14–18, UK",
+  "years": [
+   10,
+   11
+  ],
+  "keyDates": "2027 round not announced · 2026 closed 28 Jun 2026",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Essay on a big economic challenge, sent by email",
+  "skills": [
+   "Making & Defending a Case",
+   "Writing Clearly",
+   "Finding & Checking Sources"
+  ],
+  "subjects": [
+   "business",
+   "humanities"
+  ],
+  "officialUrl": "https://www.gov.uk/guidance/fcdo-next-generation-economics-competition",
+  "notes": "Run by the Foreign, Commonwealth & Development Office.",
+  "description": "An essay competition from the government's Foreign, Commonwealth & Development Office for students aged 14–18. Entrants write about a major economic challenge facing the world. A strong stretch for Year 10 and 11 students interested in economics or global affairs.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "rsb-young-photographer",
+  "name": "RSB Young Photographer of the Year",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Under 18",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 theme and dates not announced",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Photograph on an annual biology theme",
+  "skills": [
+   "Generating Ideas",
+   "Using Digital Tools"
+  ],
+  "subjects": [
+   "art",
+   "science"
+  ],
+  "officialUrl": "https://www.rsb.org.uk/competitions",
+  "notes": "The Royal Society of Biology's photography competition has a separate under-18 category.",
+  "description": "The under-18 category of the Royal Society of Biology's annual photography competition. Young photographers capture biology on a set theme each year. Ideal for nature lovers with a camera or phone.",
+  "checkedOn": "2026-12-19"
  }
 ]

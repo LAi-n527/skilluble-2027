@@ -36,6 +36,7 @@ export const SUBJECTS: Record<string, string> = {
   history: "History",
   art: "Art & Design",
   business: "Business & Enterprise",
+  "life-skills": "Life Skills & Leadership",
 };
 
 export const YEARS = [7, 8, 9, 10, 11];
