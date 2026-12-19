@@ -6,11 +6,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Skilluble · The Digital Parent: 10 Minutes a Day to Know Your Child Is on Track",
+    default: "Skilluble · The Digital Learning Parent: 10 Minutes a Day",
     template: "%s · Skilluble",
   },
   description:
-    "Skilluble is the digital parent for UK families: daily 10–15 minute lessons from your child's school term plan, plus life skills, UK competitions and a Sunday progress summary. Years 7–11.",
+    "Skilluble is the Digital Learning Parent for UK families: daily 10–15 minute lessons from your child's school term plan, plus life skills, UK competitions and a Sunday progress summary. Years 7–11.",
   openGraph: {
     type: "website",
     siteName: "Skilluble",

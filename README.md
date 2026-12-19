@@ -1,6 +1,6 @@
 # Skilluble 2027
 
-**Skilluble is the digital parent**: daily 10–15 minute lessons from a child's school term plan, life skills, UK competitions, Atri for help, and a Sunday summary for parents. Part of Lurnable Ltd.
+**Skilluble is the Digital Learning Parent**: daily 10–15 minute lessons from a child's school term plan, life skills, UK competitions, Atri for help, and a Sunday summary for parents. Part of Lurnable Ltd.
 
 This repo is phase 1: the public site.
 

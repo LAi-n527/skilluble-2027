@@ -47,7 +47,7 @@ export async function POST(req: Request) {
       child_year: childYear,
       school,
       consent: true,
-      source: clean(body.source, 40) || "landing",
+      source: clean(body.source, 80) || "landing",
       utm_source: clean(utm.source, 100) || null,
       utm_medium: clean(utm.medium, 100) || null,
       utm_campaign: clean(utm.campaign, 100) || null,
@@ -76,7 +76,7 @@ Thank you for joining the Skilluble waitlist. You're on the list, and we'll emai
 
 Until then, the Skills Directory is free to use: ${site}/skills-directory?utm_source=skilluble&utm_medium=email&utm_campaign=waitlist_confirmation
 
-Skilluble · The Digital Parent
+Skilluble · The Digital Learning Parent
 Part of Lurnable Ltd
 
 You're receiving this because you joined the waitlist at skilluble.com. Reply "unsubscribe" to be removed.`;

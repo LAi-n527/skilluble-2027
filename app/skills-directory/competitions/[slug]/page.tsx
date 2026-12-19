@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/Chrome";
 import { OpportunityCard } from "@/components/OpportunityCard";
+import { WaitlistForm } from "@/components/WaitlistForm";
 import {
   formatDate, getAll, getBySlug, similar, SITE_URL, SUBJECTS, trackedUrl, yearsLabel,
 } from "@/lib/opportunities";
@@ -106,11 +107,18 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
       {o.notes && <p style={{ color: "var(--ink-2)" }}>{o.notes}</p>}
       <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
         <a className="btn btn-primary" href={trackedUrl(o)} rel="noopener" target="_blank">Go to the Official Site</a>
-        <Link className="btn btn-outline" href="/#join">Get Reminders · Join the Waitlist</Link>
+        <a className="btn btn-outline" href="#remind">Remind Me Before It Closes</a>
       </div>
       <p className="muted" style={{ fontSize: 14 }}>
         Checked against the official site on {formatDate(o.checkedOn)}. Always confirm entry rules with the organiser. Spotted a change? Email hello@skilluble.com.
       </p>
+      <section id="remind" className="split" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 24, padding: 28, gap: 28 }}>
+        <div className="main stack" style={{ gap: 10 }}>
+          <h2 style={{ fontSize: 26 }}>Never Miss a Deadline</h2>
+          <p style={{ color: "var(--ink-2)" }}>Join free and we&apos;ll email you before {o.name} and similar opportunities for your child&apos;s year close. You&apos;ll also hear first when the Family Plan opens.</p>
+        </div>
+        <div className="side"><WaitlistForm source={`reminder:${o.slug}`} /></div>
+      </section>
       {similar(o).length > 0 && (
         <section className="stack" style={{ gap: 16, marginTop: 24 }}>
           <h2 style={{ fontSize: 26 }}>Similar Opportunities</h2>

@@ -8,7 +8,7 @@ import { closingSoon, getAll, SITE_URL } from "@/lib/opportunities";
 export const revalidate = 86400; // rebuild daily so "Closing Soon" stays current
 
 const FAQS: [string, string][] = [
-  ["What is Skilluble?", "Skilluble is the digital parent for UK families with children in Years 7–11. It turns your child's school term plan into 10–15 minute daily lessons, adds life skills like budgeting and enterprise, lists UK competitions, and sends you a Sunday summary of how they are doing."],
+  ["What is Skilluble?", "Skilluble is the Digital Learning Parent for UK families with children in Years 7–11: a companion that turns your child's school term plan into 10–15 minute daily lessons, adds life skills like budgeting and enterprise, lists UK competitions, and sends you a Sunday summary of how they are doing."],
   ["Is this another homework app?", "No. Skilluble follows what your child is actually learning at school this term, adds life skills your family cares about, and gives you a clear weekly view. It complements school rather than repeating it."],
   ["What if we join halfway through the year?", "That is fine. We ask a few questions about where your child is now, run a short check-in, and build a catch-up plan from there."],
   ["How does Atri keep my child safe?", "Atri, Skilluble's AI guide, is built for young learners and stays on learning topics. For under-16s, every conversation is visible to you."],
@@ -28,7 +28,8 @@ export default function Home() {
         "@id": `${SITE_URL}/#org`,
         name: "Skilluble",
         url: `${SITE_URL}/`,
-        description: "The digital parent for UK families with children in Years 7–11.",
+        description: "The Digital Learning Parent for UK families with children in Years 7–11.",
+        slogan: "The Digital Learning Parent",
         parentOrganization: { "@type": "Organization", name: "Lurnable Ltd", url: "https://lurnable.app/" },
         founder: { "@type": "Person", name: "Nithya Prabu", url: "https://nithyaprabu.com/" },
       },
@@ -65,7 +66,7 @@ export default function Home() {
       {/* Hero */}
       <section className="wrap split" style={{ padding: "48px 24px 140px" }}>
         <div className="main stack" style={{ gap: 24 }}>
-          <span className="pill pill-lime" style={{ alignSelf: "flex-start", fontSize: 14 }}>The Digital Parent for UK families · Years 7–11</span>
+          <span className="pill pill-lime" style={{ alignSelf: "flex-start", fontSize: 14 }}>The Digital Learning Parent · UK Years 7–11</span>
           <h1 className="h1">
             <span className="line">Ten Minutes a Day.</span>
             <span className="line">A&nbsp;Clear View of How Your Child Is Really Doing.</span>
@@ -131,7 +132,8 @@ export default function Home() {
       <section id="how" className="wrap section stack" style={{ gap: 44 }}>
         <div className="stack" style={{ gap: 12, maxWidth: 760 }}>
           <span className="eyebrow">How It Works</span>
-          <h2 className="h2">Your Digital Parent: Teacher, Coach &amp; Cheerleader in One App</h2>
+          <h2 className="h2">Your Digital Learning Parent: Teacher, Coach &amp; Cheerleader in One</h2>
+          <p className="lead">New to the idea? <Link href="/digital-learning-parent">Read what a Digital Learning Parent is, and isn&apos;t</Link>.</p>
         </div>
         <ol className="grid" style={{ listStyle: "none", padding: 0, margin: 0 }}>
           {[
@@ -194,7 +196,7 @@ export default function Home() {
           <div className="side stack" style={{ gap: 16 }}>
             <span className="eyebrow">For Parents</span>
             <h2 className="h2">You Stay in the Driving Seat</h2>
-            <p className="lead">A digital parent backs you up. It never replaces you. You set the goals, you see the progress and you decide what changes.</p>
+            <p className="lead">A Digital Learning Parent backs you up. It never replaces you. You set the goals, you see the progress and you decide what changes.</p>
           </div>
           <div className="main grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 24 }}>
             {[

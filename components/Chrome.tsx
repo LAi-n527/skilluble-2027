@@ -8,6 +8,7 @@ export function Header() {
         Skilluble
       </Link>
       <nav className="nav nav-main" aria-label="Main">
+        <Link href="/digital-learning-parent">Our Vision</Link>
         <Link href="/#how">How It Works</Link>
         <Link href="/skills-directory">Skills Directory</Link>
         <Link href="/#parents">For Parents</Link>
@@ -25,6 +26,8 @@ export function Footer() {
       <div className="wrap">
         <p>Skilluble is part of Lurnable Ltd, registered in England &amp; Wales.</p>
         <nav aria-label="Footer" className="nav">
+          <Link href="/about">About</Link>
+          <Link href="/digital-learning-parent/charter">Our Charter</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
           <Link href="/for-schools">For Schools</Link>

@@ -4,8 +4,8 @@ import { JsonLd } from "@/components/Chrome";
 import { SITE_URL } from "@/lib/opportunities";
 
 export const metadata: Metadata = {
-  title: "About Skilluble: Every Child Deserves a Digital Parent",
-  description: "Skilluble is building the digital parent for UK families. Founded by Nithya Prabu, education adviser since 2005, and part of Lurnable Ltd.",
+  title: "About Skilluble: Every Child Deserves a Digital Learning Parent",
+  description: "Skilluble is building the Digital Learning Parent for UK families. Founded by Nithya Prabu, education adviser since 2005, and part of Lurnable Ltd.",
   alternates: { canonical: "/about" },
 };
 
@@ -20,8 +20,8 @@ export default function About() {
       }} />
       <header className="stack" style={{ gap: 16 }}>
         <span className="eyebrow">About Skilluble</span>
-        <h1 className="h1" style={{ fontSize: "clamp(40px, 5vw, 66px)" }}>Every Child Deserves a Digital Parent</h1>
-        <p className="lead" style={{ fontSize: 20 }}>Skilluble is building the <Link href="/digital-parent">digital parent</Link>: a daily learning companion that follows a child&apos;s school plan and keeps parents informed and in charge.</p>
+        <h1 className="h1" style={{ fontSize: "clamp(40px, 5vw, 66px)" }}>Every Child Deserves a Digital Learning Parent</h1>
+        <p className="lead" style={{ fontSize: 20 }}>Skilluble is building the <Link href="/digital-learning-parent">Digital Learning Parent</Link>: a daily companion that follows a child&apos;s school plan and keeps parents informed and in charge.</p>
       </header>
       <section className="stack" style={{ gap: 14 }}>
         <h2 className="h2" style={{ fontSize: 32 }}>Our Mission</h2>
@@ -36,9 +36,9 @@ export default function About() {
       </section>
       <section className="stack" style={{ gap: 14 }}>
         <h2 className="h2" style={{ fontSize: 32 }}>What We Promise</h2>
-        <p style={{ color: "var(--ink-2)", fontSize: 18 }}>Parents stay in charge, nothing is hidden for under-16s, learning takes minutes not hours, and prices are honest from day one. Read all seven promises in the Digital Parent Charter.</p>
+        <p style={{ color: "var(--ink-2)", fontSize: 18 }}>Parents stay in charge, nothing is hidden for under-16s, learning takes minutes not hours, and prices are honest from day one. Read all seven promises in the Digital Learning Parent Charter.</p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-          <Link href="/digital-parent/charter" className="btn btn-dark">Read the Charter</Link>
+          <Link href="/digital-learning-parent/charter" className="btn btn-dark">Read the Charter</Link>
           <Link href="/#join" className="btn btn-outline">Join the Waitlist</Link>
         </div>
       </section>

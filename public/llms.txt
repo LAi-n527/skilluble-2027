@@ -1,8 +1,10 @@
 # Skilluble
 
-> Skilluble is the digital parent for UK families with children in Years 7–11. It turns a child's school term plan into 10–15 minute daily lessons, adds life skills such as budgeting and enterprise, lists UK competitions and opportunities, and sends parents a weekly summary. Skilluble is part of Lurnable Ltd.
+> Skilluble is the Digital Learning Parent for UK families with children in Years 7–11: a companion that turns a child's school term plan into 10–15 minute daily lessons, adds life skills such as budgeting and enterprise, lists UK competitions and opportunities, and sends parents a weekly summary. Skilluble is part of Lurnable Ltd.
 
 ## Key pages
+- [What Is a Digital Learning Parent?](https://skilluble.com/digital-learning-parent): the definition, what it does and does not do, and how it differs from digital parenting (online safety)
+- [The Digital Learning Parent Charter](https://skilluble.com/digital-learning-parent/charter): seven promises to families
 - [Skills Directory](https://skilluble.com/skills-directory): free, checked list of UK competitions, clubs and programmes for ages 11–16, with 2026–27 dates
 - [Closing Soon](https://skilluble.com/skills-directory/closing-soon): firm deadlines in the next four months
 - [Pricing](https://skilluble.com/pricing): Skills Directory free; Family Plan £9.99/month per family, coming soon
