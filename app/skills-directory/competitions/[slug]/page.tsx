@@ -117,7 +117,7 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
           <h2 style={{ fontSize: 26 }}>Never Miss a Deadline</h2>
           <p style={{ color: "var(--ink-2)" }}>Join free and we&apos;ll email you before {o.name} and similar opportunities for your child&apos;s year close. You&apos;ll also hear first when the Family Plan opens.</p>
         </div>
-        <div className="side"><WaitlistForm source={`reminder:${o.slug}`} /></div>
+        <div className="side"><WaitlistForm source={`reminder:${o.slug}`} buttonLabel="Remind Me" /></div>
       </section>
       {similar(o).length > 0 && (
         <section className="stack" style={{ gap: 16, marginTop: 24 }}>

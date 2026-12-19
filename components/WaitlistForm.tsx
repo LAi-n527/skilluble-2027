@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-export function WaitlistForm({ source = "landing" }: { source?: string }) {
+export function WaitlistForm({ source = "landing", buttonLabel = "Join the Waitlist" }: { source?: string; buttonLabel?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
 
@@ -60,15 +60,15 @@ export function WaitlistForm({ source = "landing" }: { source?: string }) {
         </label>
         <label>School (optional)<input name="school" autoComplete="off" /></label>
       </div>
-      <label style={{ position: "absolute", left: "-9999px" }} aria-hidden="true">
-        Leave this empty<input name="website" tabIndex={-1} autoComplete="off" />
-      </label>
+      <div style={{ position: "absolute", left: "-9999px" }} aria-hidden="true">
+        <input name="website" tabIndex={-1} autoComplete="off" />
+      </div>
       <label style={{ flexDirection: "row", alignItems: "flex-start", gap: 10, fontWeight: 500 }}>
         <input type="checkbox" name="consent" required style={{ marginTop: 3 }} />
         <span>I&apos;m a parent or guardian and agree to Skilluble emailing me about launch. See our <a href="/privacy">privacy notice</a>.</span>
       </label>
       <button type="submit" className="btn btn-primary" disabled={state === "sending"}>
-        {state === "sending" ? "Joining…" : "Join the Waitlist"}
+        {state === "sending" ? "Sending…" : buttonLabel}
       </button>
       {state === "error" && <p role="alert" style={{ color: "#a3260b" }}>{error}</p>}
       <p className="muted" style={{ fontSize: 13 }}>We&apos;ll only email you about Skilluble. Unsubscribe anytime.</p>
