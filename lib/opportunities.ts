@@ -18,6 +18,7 @@ export type Opportunity = {
   subjects: string[];
   officialUrl: string;
   notes: string;
+  description: string;
   checkedOn: string;
 };
 

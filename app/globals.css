@@ -126,3 +126,4 @@ a.card:hover { border-color: var(--navy); color: var(--navy); }
 .perk-lime { background: #b5d22e; }
 .perk-coral { background: #ff9f80; }
 .perk-blue { background: var(--cobalt); }
+.card-desc { font-size: 15px; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

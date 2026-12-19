@@ -23,7 +23,8 @@
   ],
   "officialUrl": "https://www.ukmt.org.uk",
   "notes": "School entry only. Top scorers invited to Junior Kangaroo and Junior Olympiad.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A one-hour, 25-question multiple-choice maths paper sat in school by pupils across the UK. The questions reward clever thinking more than memorised methods, so it suits any child who enjoys puzzles. Strong scores lead to certificates and invitations to harder follow-on rounds."
  },
  {
   "slug": "ukmt-intermediate-mathematical-challenge",
@@ -52,7 +53,8 @@
   ],
   "officialUrl": "https://www.ukmt.org.uk",
   "notes": "School entry only. Follow-on rounds for top scorers.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The UK Mathematics Trust's flagship challenge for secondary pupils up to Year 11: one hour, 25 multiple-choice problems, taken in school. It stretches confident mathematicians with problems that need insight rather than speed. Top scorers are invited to the Kangaroo and Olympiad follow-on rounds."
  },
  {
   "slug": "ukmt-team-maths-challenge",
@@ -78,7 +80,8 @@
   ],
   "officialUrl": "https://www.ukmt.org.uk",
   "notes": "School chooses the team.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Schools send a team of four pupils from Years 8 and 9 to a regional final, where they solve maths problems together against other schools. It builds teamwork and communication as much as maths. Ask your child's maths teacher whether the school is entering a team."
  },
  {
   "slug": "uk-bebras-challenge",
@@ -107,7 +110,8 @@
   ],
   "officialUrl": "https://www.bebras.uk/",
   "notes": "No coding needed. Top scorers invited to the Raspberry Pi Foundation Coding Challenge.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A short online challenge of computational-thinking puzzles, taken in school, with no coding knowledge needed. It's a gentle, fun way to discover whether your child enjoys logical problem solving. High scorers are invited to the Raspberry Pi Foundation Coding Challenge."
  },
  {
   "slug": "raspberry-pi-foundation-coding-challenge",
@@ -136,7 +140,8 @@
   ],
   "officialUrl": "https://www.bebras.uk/",
   "notes": "Replaced the Oxford University Computing Challenge.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The next step for strong Bebras performers: an online programming challenge taken in school. It replaced the Oxford University Computing Challenge and tests real coding and problem-solving skills. Watch for the 2027 date, usually announced early in the year."
  },
  {
   "slug": "national-cipher-challenge",
@@ -167,7 +172,8 @@
   ],
   "officialUrl": "https://www.cipherchallenge.org/",
   "notes": "Run by the University of Southampton.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A code-breaking competition run by the University of Southampton, in which teams crack a new encrypted message each week as an unfolding story. It's free, online and gripping for children who love puzzles, maths or spy stories. Winners are celebrated at Bletchley Park."
  },
  {
   "slug": "techfirst-girls-competition",
@@ -194,7 +200,8 @@
   ],
   "officialUrl": "https://www.gov.uk/guidance/techfirst-girls-competition-2026-winners",
   "notes": "Formerly the CyberFirst Girls Competition; now run by DSIT.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A government-backed team competition for Year 8 girls (S2 in Scotland, Year 9 in Northern Ireland) covering cyber security, cryptography and logic puzzles. Teams of up to four take part online in school. It's designed to show girls that technology careers are for them."
  },
  {
   "slug": "uk-linguistics-olympiad",
@@ -223,7 +230,8 @@
   ],
   "officialUrl": "https://www.uklo.org/",
   "notes": "Real-language puzzles; no languages needed.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Pupils solve puzzles built from real languages, working out grammar and vocabulary from clues. No knowledge of other languages is needed: it rewards pattern-spotting and careful reasoning. The Foundation and Intermediate levels suit Key Stage 3 and 4 and are taken in school."
  },
  {
   "slug": "the-big-bang-competition",
@@ -254,7 +262,8 @@
   ],
   "officialUrl": "https://www.thebigbang.org.uk/",
   "notes": "Independent-school students only via joint entries with a state school.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A national science and engineering project competition for 11–18-year-olds in state schools, home education and community groups. Young people enter a project they have designed, and finalists show it at The Big Bang Fair. It's a great goal for a child with a science fair idea."
  },
  {
   "slug": "teentech-awards-2027",
@@ -285,7 +294,8 @@
   ],
   "officialUrl": "https://teentech.com/awards/",
   "notes": "Parents can enter teams directly.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Teams of up to three young people design a tech-based idea that makes life better, safer or easier, and keep an innovation log as they develop it. Schools, parents or guardians can enter, so families can take part directly. Finalists present to industry judges."
  },
  {
   "slug": "bpho-junior-physics-challenge",
@@ -312,7 +322,8 @@
   ],
   "officialUrl": "https://www.bpho.org.uk/",
   "notes": "BPhO also runs a Year 7/8 Physics Challenge.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The British Physics Olympiad's online challenge for pupils in Year 10 and below: two short papers testing physics thinking beyond the classroom. It's entered by schools. BPhO also runs a separate challenge for Years 7 and 8."
  },
  {
   "slug": "bpho-intermediate-physics-challenge",
@@ -336,7 +347,8 @@
   ],
   "officialUrl": "https://www.bpho.org.uk/",
   "notes": "",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "An hour-long online physics paper for Year 11 pupils, set by the British Physics Olympiad and entered through school. It's a good stretch for students considering physics at A level. Certificates recognise strong performances."
  },
  {
   "slug": "uk-biology-challenge",
@@ -361,7 +373,8 @@
   ],
   "officialUrl": "https://ukbiologycompetitions.org/",
   "notes": "Over 47,000 students took part last year.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "An online biology competition for Years 9 and 10 in England and Wales, made up of two short papers and taken in school. Questions go beyond the curriculum into the natural world. Tens of thousands of students take part each year."
  },
  {
   "slug": "imperial-college-science-and-innovation-competition",
@@ -390,7 +403,8 @@
   ],
   "officialUrl": "https://edu.rsc.org/",
   "notes": "Confirm dates on Imperial's own page.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A project competition from Imperial College London with categories for ages 11–14 and 14–16. Young people develop and present an original science or innovation idea. Confirm the 2027 deadlines on Imperial's own page before starting."
  },
  {
   "slug": "stem-racing",
@@ -420,7 +434,8 @@
   ],
   "officialUrl": "https://www.stemracing.com/",
   "notes": "Teams design, build, brand and race miniature cars.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Formerly known as F1 in Schools: teams of three to six design, build, brand and race miniature cars powered by compressed air. Along the way they learn CAD, manufacturing, budgeting and presenting. Regional finals feed into national and world championships."
  },
  {
   "slug": "first-lego-league",
@@ -450,7 +465,8 @@
   ],
   "officialUrl": "https://education.theiet.org/first-lego-league-programmes/",
   "notes": "Final FIRST LEGO League season; becomes LEGO League from Aug 2027.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Teams build and program LEGO robots to complete missions, and research a real-world problem linked to the season's theme. It suits curious builders aged 9–16 working through a school or club. The 2026–27 season is the final one under this name."
  },
  {
   "slug": "astro-pi-mission-zero",
@@ -480,7 +496,8 @@
   ],
   "officialUrl": "https://astro-pi.org/mission-zero/",
   "notes": "Beginner-friendly; code is shown to astronauts on the ISS.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Write a short program that runs on a Raspberry Pi computer aboard the International Space Station, showing an image on its display for the astronauts. It takes about an hour, needs no coding experience and is free. A mentor such as a parent or teacher registers the team."
  },
  {
   "slug": "astro-pi-mission-space-lab",
@@ -510,7 +527,8 @@
   ],
   "officialUrl": "https://astro-pi.org/mission-space-lab/",
   "notes": "Needs some coding experience.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Teams of two to six write a Python program to carry out a real scientific experiment on the International Space Station. It runs over several months with a mentor and suits young people with some coding experience. Accepted programs run in space and send back data."
  },
  {
   "slug": "orwell-youth-prize",
@@ -540,7 +558,8 @@
   ],
   "officialUrl": "https://www.orwellfoundation.com/the-orwell-youth-prize/",
   "notes": "Free written feedback on drafts.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A writing prize inspired by George Orwell, open to Years 7–13, with a different theme each year (2027: 'Acts of Courage'). Entries can be essays, stories, poems or articles, up to 1,000 words for Years 7–11. Entrants can get free written feedback on a draft."
  },
  {
   "slug": "foyle-young-poets",
@@ -569,7 +588,8 @@
   ],
   "officialUrl": "https://foyleyoungpoets.org",
   "notes": "Run by The Poetry Society; 100 winners each year.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "One of the world's leading poetry competitions for 11–17-year-olds, run by The Poetry Society. It's free, online and open to young people anywhere, with poems of up to 40 lines on any theme. A hundred winners are chosen each year."
  },
  {
   "slug": "bbc-young-writers-award",
@@ -595,7 +615,8 @@
   ],
   "officialUrl": "https://www.bbc.co.uk/ywa",
   "notes": "With Cambridge University.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A short story competition for 14–18-year-olds in the UK, run by the BBC with Cambridge University. Stories can be up to 1,000 words on any subject. It's a respected first prize for teenagers who love writing fiction."
  },
  {
   "slug": "john-locke-junior-prize",
@@ -624,7 +645,8 @@
   ],
   "officialUrl": "https://www.johnlockeinstitute.com/essay-competition",
   "notes": "Suits able Years 9–10.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The junior category of the John Locke Institute's essay competition, for students under 15. Entrants choose from challenging questions in philosophy, politics, economics and more, and write a persuasive essay. It suits able, curious Year 9 and 10 students."
  },
  {
   "slug": "anthea-bell-prize",
@@ -653,7 +675,8 @@
   ],
   "officialUrl": "https://www.queens.ox.ac.uk/anthea-bell-prize",
   "notes": "French, German, Italian, Mandarin, Russian, Spanish.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A creative translation competition run by Queen's College, Oxford, for students aged 11–18. Pupils translate a poem or story from French, German, Italian, Mandarin, Russian or Spanish into English. It's entered by the school's language teacher."
  },
  {
   "slug": "rgs-young-geographer",
@@ -682,7 +705,8 @@
   ],
   "officialUrl": "https://www.rgs.org/ygoty",
   "notes": "2026 theme was 'From Source to Sea'.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The Royal Geographical Society's annual competition, in which students create a poster on a set geography theme. There are Key Stage 3 and 4 categories, and entries can come from individuals or schools. The new theme is usually announced in spring."
  },
  {
   "slug": "ha-young-historian",
@@ -711,7 +735,8 @@
   ],
   "officialUrl": "https://www.history.org.uk/student/categories/younghistorian",
   "notes": "",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The Historical Association's awards for independent history projects, including a Key Stage 3 Local History Prize. They suit children who love researching a topic in depth. Entries for under-16s are submitted by a parent or teacher."
  },
  {
   "slug": "young-wildlife-photographer",
@@ -740,7 +765,8 @@
   ],
   "officialUrl": "https://www.nhm.ac.uk/wpy",
   "notes": "Natural History Museum.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The young people's category of the Natural History Museum's famous Wildlife Photographer of the Year, for photographers aged 17 and under. Entry is free and up to ten images can be submitted. Winning photos appear in the museum's world-touring exhibition."
  },
  {
   "slug": "ra-young-artists-summer-show",
@@ -769,7 +795,8 @@
   ],
   "officialUrl": "https://www.royalacademy.org.uk",
   "notes": "Over 25,000 entries in 2026.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The Royal Academy of Arts' exhibition of work by young artists aged 4–18. Schools, art clubs and home educators submit artwork online, and selected pieces are shown at the RA in London and online. Entry is free."
  },
  {
   "slug": "rotary-youth-speaks",
@@ -799,7 +826,8 @@
   ],
   "officialUrl": "https://www.rotarygbi.org/projects/young-people/competitions/rotary-youth-speaks",
   "notes": "Depends on the local Rotary district.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A public-speaking competition in which teams of three take the roles of chair, main speaker and vote of thanks. There are Intermediate (11–13) and Senior (14–17) sections, run by local Rotary clubs. It's excellent practice for confidence and oracy."
  },
  {
   "slug": "tycoon-enterprise",
@@ -829,7 +857,8 @@
   ],
   "officialUrl": "https://www.tycoon.com",
   "notes": "Peter Jones Foundation.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "A free enterprise competition from the Peter Jones Foundation, in which school teams set up and run a real business. Teams of four to eight at Key Stage 3 and 4 plan, sell and report on how they did. Top teams are recognised at an awards ceremony."
  },
  {
   "slug": "young-enterprise-tenner",
@@ -858,7 +887,8 @@
   ],
   "officialUrl": "https://www.young-enterprise.org.uk",
   "notes": "Confirm the 2027 format before listing.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Young Enterprise's money-and-enterprise challenge, where young people start a mini business with a £10 pledge over a few weeks. It teaches budgeting, pricing and selling in a hands-on way. The secondary format is being refreshed for 2027."
  },
  {
   "slug": "national-saturday-club",
@@ -886,7 +916,8 @@
   ],
   "officialUrl": "https://saturday-club.org/join-a-club/",
   "notes": "Some clubs prioritise under-represented students.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Free Saturday-morning clubs for 13–16-year-olds at local universities, colleges and museums, in subjects such as art and design, film, writing and science. Members work with tutors and professionals and show work at a national summer show. Places are limited."
  },
  {
   "slug": "ri-maths-masterclasses",
@@ -910,7 +941,8 @@
   ],
   "officialUrl": "https://www.rigb.org/education/masterclasses",
   "notes": "Nominated by the school's maths teacher.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "The Royal Institution's series of Saturday-morning maths masterclasses for Year 9 pupils, held at universities and venues around the UK. Sessions explore exciting maths beyond the curriculum with experts. Pupils are nominated by their school's maths teacher."
  },
  {
   "slug": "smallpeice-trust",
@@ -938,6 +970,7 @@
   ],
   "officialUrl": "https://www.smallpeicetrust.org.uk",
   "notes": "Part-funded by the Trust and partners.",
-  "checkedOn": "2026-12-19"
+  "checkedOn": "2026-12-19",
+  "description": "Residential and online engineering courses for Years 8–12, where young people work on real design challenges with university and industry engineers. Residential courses usually last a few days. Bursaries are available to help with the cost."
  }
 ]

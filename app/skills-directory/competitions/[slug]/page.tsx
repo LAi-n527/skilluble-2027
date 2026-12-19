@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const firm = o.status !== "Check Date";
   return {
     title: `${o.name}: Dates, Ages & How to Enter`,
-    description: `${o.name}: ${o.ages}. ${o.free ? "Free" : o.cost}. ${firm ? o.keyDates : "2027 dates to be confirmed"}. Checked against the official site on ${formatDate(o.checkedOn)}.`.slice(0, 300),
+    description: `${o.description.split(". ")[0]}. ${o.ages}. ${o.free ? "Free" : o.cost}. ${firm ? o.keyDates : "2027 dates to be confirmed"}. Checked against the official site on ${formatDate(o.checkedOn)}.`.slice(0, 300),
     alternates: { canonical: `/skills-directory/competitions/${o.slug}` },
   };
 }
@@ -46,7 +46,7 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
     "@context": "https://schema.org",
     "@type": isEvent ? "Event" : "Course",
     name: o.name,
-    description: summary(o),
+    description: o.description,
     url,
     isAccessibleForFree: o.free,
     audience: { "@type": "EducationalAudience", educationalRole: "student", audienceType: o.ages },
@@ -89,6 +89,10 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
         <h1 className="h2" style={{ fontSize: "clamp(34px, 4.4vw, 56px)" }}>{o.name}</h1>
         <p className="lead" style={{ fontSize: 20 }}>{summary(o)}</p>
       </div>
+      <section className="stack" style={{ gap: 10 }}>
+        <h2 style={{ fontSize: 24 }}>About This Opportunity</h2>
+        <p style={{ fontSize: 18, color: "var(--ink-2)", maxWidth: 760 }}>{o.description}</p>
+      </section>
       <div className="fact-grid">
         <div className="fact fact-lime"><span className="fact-label">Who Can Enter</span><p>{o.ages}</p></div>
         <div className="fact fact-coral"><span className="fact-label">Key Dates (2026–27)</span><p>{o.keyDates}</p></div>

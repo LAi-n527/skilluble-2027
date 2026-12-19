@@ -11,6 +11,7 @@ export function OpportunityCard({ o }: { o: Opportunity }) {
     <Link href={`/skills-directory/competitions/${o.slug}`} className="card">
       <span className={`pill ${badge.cls}`} style={{ alignSelf: "flex-start" }}>{badge.text}</span>
       <h3>{o.name}</h3>
+      <p className="card-desc">{o.description}</p>
       <p className="muted" style={{ fontSize: 14 }}>
         {o.free ? "Free" : o.cost} · {yearsLabel(o.years)} · {o.skills[0]}
       </p>
