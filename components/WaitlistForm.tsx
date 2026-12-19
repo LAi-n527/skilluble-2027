@@ -43,7 +43,7 @@ export function WaitlistForm({ source = "landing", buttonLabel = "Join the Waitl
     return (
       <div className="stack" role="status">
         <h3 style={{ fontSize: 28 }}>You&apos;re on the List</h3>
-        <p className="muted">Thank you. We&apos;ve sent you a confirmation email, and we&apos;ll email you as soon as the Family Plan opens.</p>
+        <p className="muted">Thank you. We&apos;ll email you as soon as the Family Plan opens.</p>
       </div>
     );
   }
