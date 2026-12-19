@@ -58,6 +58,8 @@ a.card { text-decoration: none; color: var(--navy); }
 a.card:hover { border-color: var(--navy); color: var(--navy); }
 .dark { background: var(--navy); color: var(--paper); }
 .dark .muted { color: #c8cce0; }
+.dark .light-card .muted { color: var(--ink-3); }
+.dark .light-card a { color: var(--cobalt); }
 
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 24px; }
 .facts dt { font-weight: 700; }

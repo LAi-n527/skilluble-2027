@@ -235,7 +235,7 @@ export default function Home() {
             <h2 className="h2" style={{ fontSize: "clamp(34px, 4vw, 56px)" }}>Be First to Know When the Family Plan Opens</h2>
             <p className="lead muted">We&apos;re building daily learning now. Join the waitlist and we&apos;ll email you when the Family Plan opens. Until then, the Skills Directory is free to use.</p>
           </div>
-          <div className="side" style={{ background: "var(--paper)", color: "var(--navy)", borderRadius: 28, padding: 30 }}>
+          <div className="side light-card" style={{ background: "var(--paper)", color: "var(--navy)", borderRadius: 28, padding: 30 }}>
             <WaitlistForm />
           </div>
         </div>
