@@ -41,7 +41,7 @@ export default function DigitalParent() {
         url,
         datePublished: "2026-12-19",
         dateModified: "2026-12-19",
-        author: { "@type": "Person", name: "Nithya Prabu", url: "https://nithyaprabu.com/" },
+        author: { "@id": `${SITE_URL}/#org` },
         publisher: { "@id": `${SITE_URL}/#org` },
         about: { "@id": `${url}#term` },
       },

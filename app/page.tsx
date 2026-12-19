@@ -31,7 +31,6 @@ export default function Home() {
         description: "The Digital Learning Parent for UK families with children in Years 7–11.",
         slogan: "The Digital Learning Parent",
         parentOrganization: { "@type": "Organization", name: "Lurnable Ltd", url: "https://lurnable.app/" },
-        founder: { "@type": "Person", name: "Nithya Prabu", url: "https://nithyaprabu.com/" },
       },
       { "@type": "WebSite", "@id": `${SITE_URL}/#site`, url: `${SITE_URL}/`, name: "Skilluble", publisher: { "@id": `${SITE_URL}/#org` } },
       {

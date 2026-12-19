@@ -16,7 +16,7 @@ const PROMISES: [string, string][] = [
   ["Follow the School, Never Compete With It", "Learning at home follows what the teacher is teaching this term. Teachers lead; a Digital Learning Parent supports."],
   ["Tell Families the Truth", "Honest progress (including \u201cneeds attention\u201d), honest prices shown from day one, and no paid placements dressed up as advice."],
   ["Protect Children's Data", "Collect only what is needed, never sell it, never use it for advertising, and design around the ICO's Age Appropriate Design Code."],
-  ["Prove Skills Through Real Work", "Certificates are earned through real projects, challenges and competitions, and say \u201cmapped to\u201d a skills framework, never \u201caccredited by\u201d one."],
+  ["Prove Skills Through Real Work", "Certificates are earned through real projects, challenges and competitions."],
 ];
 
 export default function Charter() {
@@ -30,7 +30,7 @@ export default function Charter() {
         description: "Seven promises every Digital Learning Parent should keep to families.",
         url,
         datePublished: "2026-12-19",
-        author: { "@type": "Person", name: "Nithya Prabu", url: "https://nithyaprabu.com/" },
+        author: { "@id": `${SITE_URL}/#org` },
         publisher: { "@id": `${SITE_URL}/#org` },
         about: { "@id": `${SITE_URL}/digital-learning-parent#term` },
       }} />
