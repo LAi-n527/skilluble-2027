@@ -71,19 +71,7 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
     ],
   };
 
-  const facts: [string, React.ReactNode][] = [
-    ["Who can enter", o.ages],
-    ["Key dates (2026–27)", o.keyDates],
-    ["Cost", o.cost],
-    ["Format", o.format],
-    ["Skills it builds", o.skills.join(" · ")],
-    ["Subjects", o.subjects.map((s) => (
-      <Link key={s} href={`/skills-directory/${s}`} style={{ marginRight: 10 }}>{SUBJECTS[s] ?? s}</Link>
-    ))],
-    ["Year groups", o.years.map((y) => (
-      <Link key={y} href={`/skills-directory/year-${y}`} style={{ marginRight: 10 }}>Year {y}</Link>
-    ))],
-  ];
+
 
   return (
     <article className="wrap section stack" style={{ gap: 28, paddingTop: 32, maxWidth: 960 }}>
@@ -101,9 +89,23 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
         <h1 className="h2" style={{ fontSize: "clamp(34px, 4.4vw, 56px)" }}>{o.name}</h1>
         <p className="lead" style={{ fontSize: 20 }}>{summary(o)}</p>
       </div>
-      <dl className="facts">
-        {facts.map(([k, v]) => (<div key={k} style={{ display: "contents" }}><dt>{k}</dt><dd>{v}</dd></div>))}
-      </dl>
+      <div className="fact-grid">
+        <div className="fact fact-lime"><span className="fact-label">Who Can Enter</span><p>{o.ages}</p></div>
+        <div className="fact fact-coral"><span className="fact-label">Key Dates (2026–27)</span><p>{o.keyDates}</p></div>
+        <div className="fact fact-blue"><span className="fact-label">Cost</span><p>{o.free ? <span className="pill pill-lime">Free</span> : o.cost}</p></div>
+        <div className="fact fact-cream"><span className="fact-label">Format</span><p>{o.format}</p></div>
+        <div className="fact fact-navy fact-wide">
+          <span className="fact-label">Skills It Builds</span>
+          <div className="chips">{o.skills.map((s) => <span key={s} className="skill-chip">{s}</span>)}</div>
+        </div>
+        <div className="fact fact-white fact-wide">
+          <span className="fact-label">Subjects &amp; Year Groups</span>
+          <div className="chips">
+            {o.subjects.map((s) => <Link key={s} href={`/skills-directory/${s}`} className="tag tag-coral">{SUBJECTS[s] ?? s}</Link>)}
+            {o.years.map((y) => <Link key={y} href={`/skills-directory/year-${y}`} className="tag tag-blue">Year {y}</Link>)}
+          </div>
+        </div>
+      </div>
       {o.notes && <p style={{ color: "var(--ink-2)" }}>{o.notes}</p>}
       <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
         <a className="btn btn-primary" href={trackedUrl(o)} rel="noopener" target="_blank">Go to the Official Site</a>
@@ -112,10 +114,15 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
       <p className="muted" style={{ fontSize: 14 }}>
         Checked against the official site on {formatDate(o.checkedOn)}. Always confirm entry rules with the organiser. Spotted a change? Email hello@skilluble.com.
       </p>
-      <section id="remind" className="split" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 24, padding: 28, gap: 28 }}>
+      <section id="remind" className="split" style={{ background: "#fff", border: "1px solid var(--line)", borderRadius: 24, padding: 28, gap: 28, alignItems: "flex-start" }}>
         <div className="main stack" style={{ gap: 10 }}>
           <h2 style={{ fontSize: 26 }}>Never Miss a Deadline</h2>
           <p style={{ color: "var(--ink-2)" }}>Join free and we&apos;ll email you before {o.name} and similar opportunities for your child&apos;s year close. You&apos;ll also hear first when the Family Plan opens.</p>
+          <ul className="perks">
+            <li><span className="perk-dot perk-lime" aria-hidden="true" />Only deadlines for your child&apos;s year</li>
+            <li><span className="perk-dot perk-coral" aria-hidden="true" />New verified opportunities every month</li>
+            <li><span className="perk-dot perk-blue" aria-hidden="true" />Free, no spam, unsubscribe anytime</li>
+          </ul>
         </div>
         <div className="side"><WaitlistForm source={`reminder:${o.slug}`} buttonLabel="Remind Me" /></div>
       </section>
