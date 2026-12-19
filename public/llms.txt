@@ -1,0 +1,15 @@
+# Skilluble
+
+> Skilluble is the digital parent for UK families with children in Years 7–11. It turns a child's school term plan into 10–15 minute daily lessons, adds life skills such as budgeting and enterprise, lists UK competitions and opportunities, and sends parents a weekly summary. Skilluble is part of Lurnable Ltd.
+
+## Key pages
+- [Skills Directory](https://skilluble.com/skills-directory): free, checked list of UK competitions, clubs and programmes for ages 11–16, with 2026–27 dates
+- [Closing Soon](https://skilluble.com/skills-directory/closing-soon): firm deadlines in the next four months
+- [Pricing](https://skilluble.com/pricing): Skills Directory free; Family Plan £9.99/month per family, coming soon
+- [For Schools](https://skilluble.com/for-schools)
+
+## Facts
+- Ages: 11–16 (Years 7–11), UK curriculum
+- Parents can read all AI chats for children under 16
+- Every directory listing shows the date it was last checked against the organiser's own site
+- Contact: hello@skilluble.com

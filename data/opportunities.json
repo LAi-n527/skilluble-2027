@@ -1,0 +1,943 @@
+[
+ {
+  "slug": "ukmt-junior-mathematical-challenge",
+  "name": "UKMT Junior Mathematical Challenge",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Year 8 & below",
+  "years": [
+   7,
+   8
+  ],
+  "keyDates": "Late April / early May 2027 (sources differ: 27 Apr vs 5 May)",
+  "deadline": null,
+  "cost": "Small fee per entry, paid by school",
+  "free": false,
+  "format": "In school · 60 min · 25 multiple-choice",
+  "skills": [
+   "Problem Solving",
+   "Working with Numbers & Data"
+  ],
+  "subjects": [
+   "maths"
+  ],
+  "officialUrl": "https://www.ukmt.org.uk",
+  "notes": "School entry only. Top scorers invited to Junior Kangaroo and Junior Olympiad.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ukmt-intermediate-mathematical-challenge",
+  "name": "UKMT Intermediate Mathematical Challenge",
+  "status": "Confirmed",
+  "type": "Competition",
+  "ages": "Year 11 & below",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "27 Jan 2027 · posted-paper orders by 4 Jan 2027",
+  "deadline": "2027-01-27",
+  "cost": "School buys packs (about £16 per 10 papers)",
+  "free": false,
+  "format": "In school · 60 min · 25 multiple-choice",
+  "skills": [
+   "Problem Solving",
+   "Working with Numbers & Data"
+  ],
+  "subjects": [
+   "maths"
+  ],
+  "officialUrl": "https://www.ukmt.org.uk",
+  "notes": "School entry only. Follow-on rounds for top scorers.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ukmt-team-maths-challenge",
+  "name": "UKMT Team Maths Challenge",
+  "status": "Confirmed",
+  "type": "Competition",
+  "ages": "Years 8–9 (team of 4, max two Year 9s)",
+  "years": [
+   8,
+   9
+  ],
+  "keyDates": "Regional finals Feb–Apr 2027",
+  "deadline": null,
+  "cost": "School entry fee",
+  "free": false,
+  "format": "In person · regional final",
+  "skills": [
+   "Working in a Team",
+   "Problem Solving"
+  ],
+  "subjects": [
+   "maths"
+  ],
+  "officialUrl": "https://www.ukmt.org.uk",
+  "notes": "School chooses the team.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "uk-bebras-challenge",
+  "name": "UK Bebras Challenge",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Ages 6–19 (all secondary years)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2026 round closed 20 Nov 2026 · next round Nov 2027",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · in school (home-educated can register)",
+  "skills": [
+   "Problem Solving",
+   "Using Digital Tools"
+  ],
+  "subjects": [
+   "computing"
+  ],
+  "officialUrl": "https://www.bebras.uk/",
+  "notes": "No coding needed. Top scorers invited to the Raspberry Pi Foundation Coding Challenge.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "raspberry-pi-foundation-coding-challenge",
+  "name": "Raspberry Pi Foundation Coding Challenge",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Secondary students (Bebras follow-on)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "UK round ran in March 2026 · 2027 date not yet published",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · in school",
+  "skills": [
+   "Using Digital Tools",
+   "Testing Ideas"
+  ],
+  "subjects": [
+   "computing"
+  ],
+  "officialUrl": "https://www.bebras.uk/",
+  "notes": "Replaced the Oxford University Computing Challenge.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "national-cipher-challenge",
+  "name": "National Cipher Challenge",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "UK secondary & home-schooled students",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Running now: Sept 2026 – Jan 2027 · prizegiving 10 Mar 2027, Bletchley Park",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · teams",
+  "skills": [
+   "Problem Solving",
+   "Bouncing Back",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "maths",
+   "computing"
+  ],
+  "officialUrl": "https://www.cipherchallenge.org/",
+  "notes": "Run by the University of Southampton.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "techfirst-girls-competition",
+  "name": "TechFirst Girls Competition",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Year 8 girls (England & Wales), S2, Year 9 NI · teams up to 4",
+  "years": [
+   8,
+   9
+  ],
+  "keyDates": "2026 round ran 11–20 Nov 2026 · next round Nov 2027",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · in school",
+  "skills": [
+   "Problem Solving",
+   "Using Digital Tools",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "computing"
+  ],
+  "officialUrl": "https://www.gov.uk/guidance/techfirst-girls-competition-2026-winners",
+  "notes": "Formerly the CyberFirst Girls Competition; now run by DSIT.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "uk-linguistics-olympiad",
+  "name": "UK Linguistics Olympiad",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Foundation level for KS3–4 · Intermediate for KS4",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Foundation & Intermediate test week 11–16 Jan 2027",
+  "deadline": "2027-01-16",
+  "cost": "Free",
+  "free": true,
+  "format": "In school · puzzle papers",
+  "skills": [
+   "Asking Good Questions",
+   "Reaching Conclusions"
+  ],
+  "subjects": [
+   "languages"
+  ],
+  "officialUrl": "https://www.uklo.org/",
+  "notes": "Real-language puzzles; no languages needed.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "the-big-bang-competition",
+  "name": "The Big Bang Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 11–18 in state schools, home-educated or community groups",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 deadline listed as 12 Mar 2027 by RSC, not yet on Big Bang site",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Project · individual or team · finalists at The Big Bang Fair",
+  "skills": [
+   "Testing Ideas",
+   "Reaching Conclusions",
+   "Speaking & Presenting"
+  ],
+  "subjects": [
+   "science",
+   "engineering"
+  ],
+  "officialUrl": "https://www.thebigbang.org.uk/",
+  "notes": "Independent-school students only via joint entries with a state school.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "teentech-awards-2027",
+  "name": "TeenTech Awards 2027",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Years 7–11 (11–16) and 12–13 · teams up to 3",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Projects due 19 Mar 2027",
+  "deadline": "2027-03-19",
+  "cost": "Check",
+  "free": false,
+  "format": "Project & innovation log · school, parent or guardian can enter",
+  "skills": [
+   "Generating Ideas",
+   "Testing Ideas",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "science",
+   "computing"
+  ],
+  "officialUrl": "https://teentech.com/awards/",
+  "notes": "Parents can enter teams directly.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "bpho-junior-physics-challenge",
+  "name": "BPhO Junior Physics Challenge",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Year 10 & below",
+  "years": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "keyDates": "Usually early May (4 May in 2026) · 2027 date not found",
+  "deadline": null,
+  "cost": "School entry",
+  "free": false,
+  "format": "Online · two 25-min papers",
+  "skills": [
+   "Problem Solving"
+  ],
+  "subjects": [
+   "science"
+  ],
+  "officialUrl": "https://www.bpho.org.uk/",
+  "notes": "BPhO also runs a Year 7/8 Physics Challenge.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "bpho-intermediate-physics-challenge",
+  "name": "BPhO Intermediate Physics Challenge",
+  "status": "Confirmed",
+  "type": "Competition",
+  "ages": "Year 11",
+  "years": [
+   11
+  ],
+  "keyDates": "26 Feb 2027",
+  "deadline": "2027-02-26",
+  "cost": "School entry",
+  "free": false,
+  "format": "Online · 1 hour",
+  "skills": [
+   "Problem Solving"
+  ],
+  "subjects": [
+   "science"
+  ],
+  "officialUrl": "https://www.bpho.org.uk/",
+  "notes": "",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "uk-biology-challenge",
+  "name": "UK Biology Challenge",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Years 9–10 (England & Wales)",
+  "years": [
+   9,
+   10
+  ],
+  "keyDates": "Usually late April – May · 2027 dates not captured yet",
+  "deadline": null,
+  "cost": "School entry fee",
+  "free": false,
+  "format": "Online · two 25-min papers",
+  "skills": [
+   "Reaching Conclusions"
+  ],
+  "subjects": [
+   "science"
+  ],
+  "officialUrl": "https://ukbiologycompetitions.org/",
+  "notes": "Over 47,000 students took part last year.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "imperial-college-science-and-innovation-competition",
+  "name": "Imperial College Science & Innovation Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Categories 11–14 and 14–16 (also 4–11, 16–19)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Final entries 22 Jan 2027 (per RSC list) · confirm on Imperial's page",
+  "deadline": null,
+  "cost": "Check",
+  "free": false,
+  "format": "Project",
+  "skills": [
+   "Generating Ideas",
+   "Testing Ideas"
+  ],
+  "subjects": [
+   "science"
+  ],
+  "officialUrl": "https://edu.rsc.org/",
+  "notes": "Confirm dates on Imperial's own page.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "stem-racing",
+  "name": "STEM Racing (formerly F1 in Schools)",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Entry class 11–14 · Development 11–19 · Professional 14–19 · teams of 3–6",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2026–27 season under way · regional deadlines vary",
+  "deadline": null,
+  "cost": "£50–£100 per team",
+  "free": false,
+  "format": "Team project · regional finals",
+  "skills": [
+   "Designing & Building",
+   "Working in a Team",
+   "Managing Money & Resources"
+  ],
+  "subjects": [
+   "engineering"
+  ],
+  "officialUrl": "https://www.stemracing.com/",
+  "notes": "Teams design, build, brand and race miniature cars.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "first-lego-league",
+  "name": "FIRST LEGO League (Founders & Future Edition)",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Ages 9–16",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Regional tournaments Feb–Mar 2027",
+  "deadline": null,
+  "cost": "Kit plus fees",
+  "free": false,
+  "format": "Team · school or club",
+  "skills": [
+   "Designing & Building",
+   "Working in a Team",
+   "Testing Ideas"
+  ],
+  "subjects": [
+   "engineering"
+  ],
+  "officialUrl": "https://education.theiet.org/first-lego-league-programmes/",
+  "notes": "Final FIRST LEGO League season; becomes LEGO League from Aug 2027.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "astro-pi-mission-zero",
+  "name": "Astro Pi Mission Zero",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Age 19 & under (best 9–16) · teams up to 4",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Open now · deadline 22 Mar 2027, 12:00",
+  "deadline": "2027-03-22",
+  "cost": "Free",
+  "free": true,
+  "format": "Online · about 1 hour · a mentor registers the team",
+  "skills": [
+   "Using Digital Tools",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "computing",
+   "science"
+  ],
+  "officialUrl": "https://astro-pi.org/mission-zero/",
+  "notes": "Beginner-friendly; code is shown to astronauts on the ISS.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "astro-pi-mission-space-lab",
+  "name": "Astro Pi Mission Space Lab",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Ages 12–19 recommended · teams of 2–6",
+  "years": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Programs due 22 Feb 2027 · run on the ISS Apr–May 2027",
+  "deadline": "2027-02-22",
+  "cost": "Free",
+  "free": true,
+  "format": "Online · about 4 months · mentor-supervised",
+  "skills": [
+   "Using Digital Tools",
+   "Testing Ideas",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "computing",
+   "science"
+  ],
+  "officialUrl": "https://astro-pi.org/mission-space-lab/",
+  "notes": "Needs some coding experience.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "orwell-youth-prize",
+  "name": "Orwell Youth Prize 2027",
+  "status": "Confirmed",
+  "type": "Competition",
+  "ages": "Years 7–13 (UK or British curriculum abroad)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Theme 'Acts of Courage' · feedback deadline 3 Mar 2027 · final deadline 28 Apr 2027",
+  "deadline": "2027-04-28",
+  "cost": "Free",
+  "free": true,
+  "format": "Any written form · 1,000 words for Years 7–11",
+  "skills": [
+   "Writing Clearly",
+   "Making & Defending a Case"
+  ],
+  "subjects": [
+   "english",
+   "humanities"
+  ],
+  "officialUrl": "https://www.orwellfoundation.com/the-orwell-youth-prize/",
+  "notes": "Free written feedback on drafts.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "foyle-young-poets",
+  "name": "Foyle Young Poets of the Year Award",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 11–17, anywhere",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 round not announced · 2026 ran April – 31 Jul 2026",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · poems up to 40 lines",
+  "skills": [
+   "Writing Clearly",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "english"
+  ],
+  "officialUrl": "https://foyleyoungpoets.org",
+  "notes": "Run by The Poetry Society; 100 winners each year.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "bbc-young-writers-award",
+  "name": "BBC Young Writers' Award",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 14–18, UK",
+  "years": [
+   10,
+   11
+  ],
+  "keyDates": "2027 round usually opens in January",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Short story up to 1,000 words",
+  "skills": [
+   "Writing Clearly",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "english"
+  ],
+  "officialUrl": "https://www.bbc.co.uk/ywa",
+  "notes": "With Cambridge University.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "john-locke-junior-prize",
+  "name": "John Locke Institute Junior Prize",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Under 15",
+  "years": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "keyDates": "2027 questions not posted · 2026 pattern: register by 31 Mar, essay by 31 May",
+  "deadline": null,
+  "cost": "Free (fee only for late entry)",
+  "free": true,
+  "format": "Online essay · parental consent needed",
+  "skills": [
+   "Making & Defending a Case",
+   "Writing Clearly",
+   "Thinking Ethically"
+  ],
+  "subjects": [
+   "humanities"
+  ],
+  "officialUrl": "https://www.johnlockeinstitute.com/essay-competition",
+  "notes": "Suits able Years 9–10.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "anthea-bell-prize",
+  "name": "Anthea Bell Prize for Young Translators",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "Ages 11–18 (Years 7–13)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Entry window usually Feb–Mar (2026: 2 Feb – 27 Mar)",
+  "deadline": null,
+  "cost": "Free · entered by the school's language teacher",
+  "free": true,
+  "format": "Creative translation · in school",
+  "skills": [
+   "Writing Clearly",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "languages"
+  ],
+  "officialUrl": "https://www.queens.ox.ac.uk/anthea-bell-prize",
+  "notes": "French, German, Italian, Mandarin, Russian, Spanish.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "rgs-young-geographer",
+  "name": "RGS Young Geographer of the Year",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "KS3 and KS4 categories",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 theme usually released in spring",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Poster on a set theme",
+  "skills": [
+   "Finding & Checking Sources",
+   "Generating Ideas"
+  ],
+  "subjects": [
+   "geography"
+  ],
+  "officialUrl": "https://www.rgs.org/ygoty",
+  "notes": "2026 theme was 'From Source to Sea'.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ha-young-historian",
+  "name": "HA Young Historian Awards",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Includes a KS3 Local History Prize",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 round not yet seen",
+  "deadline": null,
+  "cost": "Check",
+  "free": false,
+  "format": "Independent history project · under-16s entered by a parent or teacher",
+  "skills": [
+   "Finding & Checking Sources",
+   "Writing Clearly"
+  ],
+  "subjects": [
+   "history"
+  ],
+  "officialUrl": "https://www.history.org.uk/student/categories/younghistorian",
+  "notes": "",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "young-wildlife-photographer",
+  "name": "Young Wildlife Photographer of the Year",
+  "status": "Verified",
+  "type": "Competition",
+  "ages": "17 & under (age groups 11–14 and 15–17)",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Results 12 Mar 2027 · next round opens autumn 2027",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Online · up to 10 photos",
+  "skills": [
+   "Generating Ideas",
+   "Using Digital Tools"
+  ],
+  "subjects": [
+   "art"
+  ],
+  "officialUrl": "https://www.nhm.ac.uk/wpy",
+  "notes": "Natural History Museum.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ra-young-artists-summer-show",
+  "name": "RA Young Artists' Summer Show",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 4–18 · school, art club or home educator registers",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 entry dates not found",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Artwork submitted online",
+  "skills": [
+   "Generating Ideas",
+   "Designing & Building"
+  ],
+  "subjects": [
+   "art"
+  ],
+  "officialUrl": "https://www.royalacademy.org.uk",
+  "notes": "Over 25,000 entries in 2026.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "rotary-youth-speaks",
+  "name": "Rotary Youth Speaks",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Intermediate 11–13 · Senior 14–17 · teams of 3",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Local heats run by Rotary districts",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Public speaking",
+  "skills": [
+   "Speaking & Presenting",
+   "Listening",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "english"
+  ],
+  "officialUrl": "https://www.rotarygbi.org/projects/young-people/competitions/rotary-youth-speaks",
+  "notes": "Depends on the local Rotary district.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "tycoon-enterprise",
+  "name": "Tycoon Enterprise Competition",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "KS2–KS5 · teams of 4–8 at KS3–4",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Runs through the school year",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "School team runs a real business",
+  "skills": [
+   "Managing Money & Resources",
+   "Spotting Opportunities",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "business"
+  ],
+  "officialUrl": "https://www.tycoon.com",
+  "notes": "Peter Jones Foundation.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "young-enterprise-tenner",
+  "name": "Young Enterprise Tenner / 10X Challenge",
+  "status": "Check Date",
+  "type": "Competition",
+  "ages": "Ages 11–19",
+  "years": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "Relaunching for secondary from spring 2027",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "£10 pledge to start a mini business · school-led",
+  "skills": [
+   "Managing Money & Resources",
+   "Spotting Opportunities"
+  ],
+  "subjects": [
+   "business"
+  ],
+  "officialUrl": "https://www.young-enterprise.org.uk",
+  "notes": "Confirm the 2027 format before listing.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "national-saturday-club",
+  "name": "National Saturday Club",
+  "status": "Verified",
+  "type": "Club",
+  "ages": "Ages 13–16",
+  "years": [
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2026–27 clubs running now",
+  "deadline": null,
+  "cost": "Free",
+  "free": true,
+  "format": "Saturday mornings in term time at a local university, college or museum",
+  "skills": [
+   "Generating Ideas",
+   "Designing & Building"
+  ],
+  "subjects": [
+   "art",
+   "english"
+  ],
+  "officialUrl": "https://saturday-club.org/join-a-club/",
+  "notes": "Some clubs prioritise under-represented students.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "ri-maths-masterclasses",
+  "name": "Royal Institution Mathematics Masterclasses",
+  "status": "Verified",
+  "type": "Masterclass",
+  "ages": "Year 9",
+  "years": [
+   9
+  ],
+  "keyDates": "Spring 2027 series at local universities",
+  "deadline": null,
+  "cost": "Usually free",
+  "free": true,
+  "format": "Saturday mornings · around 6 sessions",
+  "skills": [
+   "Problem Solving"
+  ],
+  "subjects": [
+   "maths"
+  ],
+  "officialUrl": "https://www.rigb.org/education/masterclasses",
+  "notes": "Nominated by the school's maths teacher.",
+  "checkedOn": "2026-12-19"
+ },
+ {
+  "slug": "smallpeice-trust",
+  "name": "Smallpeice Trust Engineering Courses",
+  "status": "Check Date",
+  "type": "Holiday Programme",
+  "ages": "Years 8–12",
+  "years": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "keyDates": "2027 course dates not captured",
+  "deadline": null,
+  "cost": "£395 residential · £150 online · bursaries",
+  "free": false,
+  "format": "Residential or online",
+  "skills": [
+   "Designing & Building",
+   "Working in a Team"
+  ],
+  "subjects": [
+   "engineering"
+  ],
+  "officialUrl": "https://www.smallpeicetrust.org.uk",
+  "notes": "Part-funded by the Trust and partners.",
+  "checkedOn": "2026-12-19"
+ }
+]
