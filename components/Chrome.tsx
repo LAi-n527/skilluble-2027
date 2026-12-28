@@ -31,7 +31,7 @@ export function Footer() {
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
           <Link href="/for-schools">For Schools</Link>
-          <a href="https://lurnable.app/?utm_source=skilluble&utm_medium=website&utm_campaign=cross_brand_2027&utm_content=footer">Lurnable</a>
+          <a href="https://lurnable.app/?utm_source=skilluble&utm_medium=referral&utm_campaign=crosslink&utm_content=footer">Lurnable</a>
         </nav>
       </div>
     </footer>
