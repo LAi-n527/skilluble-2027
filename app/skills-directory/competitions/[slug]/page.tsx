@@ -75,7 +75,7 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
 
 
   return (
-    <article className="wrap section stack" style={{ gap: 28, paddingTop: 32, maxWidth: 960 }}>
+    <article className="wrap section stack" style={{ gap: 28, paddingTop: 32, maxWidth: 1008 }}>
       <JsonLd data={main} />
       <JsonLd data={crumbs} />
       <nav className="breadcrumbs" aria-label="Breadcrumb">
