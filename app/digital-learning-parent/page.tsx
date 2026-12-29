@@ -82,7 +82,7 @@ export default function DigitalParent() {
 
       <section className="stack" style={{ gap: 18 }}>
         <h2 className="h2" style={{ fontSize: 34 }}>What a Digital Learning Parent Is Not</h2>
-        <div className="facts" style={{ gridTemplateColumns: "minmax(160px, max-content) 1fr" }}>
+        <div className="facts" style={{ gridTemplateColumns: "fit-content(40%) minmax(0, 1fr)" }}>
           <dt>Not a replacement</dt><dd>It backs parents up and follows teachers. Parenting and teaching stay human.</dd>
           <dt>Not a screen babysitter</dt><dd>Sessions are short and have a clear end. The goal is a habit, not hours online.</dd>
           <dt>Not a secret-keeper</dt><dd>For children under 16, parents can read every conversation with Atri, Lurnable&apos;s AI Coach.</dd>

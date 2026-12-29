@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/Chrome";
+import { TakeThisFurther } from "@/components/CrossLinks";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import {
@@ -136,6 +137,7 @@ export default async function ListingPage({ params }: { params: Promise<Params> 
           <div className="grid">{similar(o).map((x) => <OpportunityCard key={x.slug} o={x} />)}</div>
         </section>
       )}
+      <TakeThisFurther o={o} />
     </article>
   );
 }

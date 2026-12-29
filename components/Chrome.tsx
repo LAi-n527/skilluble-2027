@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { FooterPlatforms } from "@/components/CrossLinks";
+import { crossUrl } from "@/lib/crosslinks";
 
 export function Header() {
   return (
@@ -24,15 +26,17 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="wrap">
-        <p>Skilluble is part of Lurnable Ltd, registered in England &amp; Wales.</p>
-        <nav aria-label="Footer" className="nav">
-          <Link href="/about">About</Link>
-          <Link href="/digital-learning-parent/charter">Our Charter</Link>
-          <Link href="/privacy">Privacy</Link>
-          <Link href="/terms">Terms</Link>
-          <Link href="/for-schools">For Schools</Link>
-          <a href="https://lurnable.app/?utm_source=skilluble&utm_medium=referral&utm_campaign=crosslink&utm_content=footer">Lurnable</a>
-        </nav>
+        <FooterPlatforms />
+        <div className="footer-base">
+          <p>© 2026 Skilluble, part of <a href={crossUrl("https://www.lurnable.com/", "footer")} target="_blank" rel="noopener">Lurnable</a> Ltd, registered in England &amp; Wales.</p>
+          <nav aria-label="Footer" className="nav">
+            <Link href="/about">About</Link>
+            <Link href="/digital-learning-parent/charter">Our Charter</Link>
+            <Link href="/for-schools">For Schools</Link>
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/terms">Terms</Link>
+          </nav>
+        </div>
       </div>
     </footer>
   );
