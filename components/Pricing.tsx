@@ -8,7 +8,7 @@ export function PricingSection() {
         <h2 className="h2">Simple, Honest Pricing</h2>
         <p className="lead">The Skills Directory is free for everyone. Daily learning comes with the Family Plan, coming soon.</p>
       </div>
-      <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
+      <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))" }}>
         <div className="card" style={{ padding: 32, gap: 18, borderRadius: 28 }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}><h3 style={{ fontSize: 26 }}>Skills Directory</h3><span className="pill pill-lime">Free</span></div>
           <p style={{ fontFamily: "var(--display)", fontSize: 48, fontWeight: 800 }}>£0</p>
