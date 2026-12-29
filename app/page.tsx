@@ -11,7 +11,7 @@ const FAQS: [string, string][] = [
   ["What is Skilluble?", "Skilluble is the Digital Learning Parent for UK families with children in Years 7–11: a companion that turns your child's school term plan into 10–15 minute daily lessons, adds life skills like budgeting and enterprise, lists UK competitions, and sends you a Sunday summary of how they are doing."],
   ["Is this another homework app?", "No. Skilluble follows what your child is actually learning at school this term, adds life skills your family cares about, and gives you a clear weekly view. It complements school rather than repeating it."],
   ["What if we join halfway through the year?", "That is fine. We ask a few questions about where your child is now, run a short check-in, and build a catch-up plan from there."],
-  ["How does Atri keep my child safe?", "Atri, Skilluble's AI guide, is built for young learners and stays on learning topics. For under-16s, every conversation is visible to you."],
+  ["How does Atri keep my child safe?", "Atri, Lurnable's AI Coach, is built for young learners and stays on learning topics. For under-16s, every conversation is visible to you."],
   ["How much does Skilluble cost?", "The Skills Directory is free. The Family Plan, with daily lessons, Atri and the Sunday summary, will cost £9.99 a month per family. It is coming soon: join the waitlist and we will tell you the moment it opens."],
   ["Which year groups is it for?", "We are starting with Years 7 and 8 and expanding up to Year 11. The Skills Directory covers ages 11–16 from day one."],
 ];
@@ -138,7 +138,7 @@ export default function Home() {
           {[
             ["Add Their School Plan", "Each September, add what their school teaches each term. We find it online, or you and your child tell us. Joining mid-year? We start from where they are."],
             ["10–15 Minutes a Day", "Bite-sized lessons that follow the classroom, week by week. Keen to keep going? They can pick any topic and revisit anything."],
-            ["Ask Atri, Anytime", "Stuck on homework or curious about something new? Atri, our AI guide, explains it step by step and remembers where they need more help."],
+            ["Ask Atri, Anytime", "Stuck on homework or curious about something new? Atri, Lurnable's AI Coach, explains it step by step and remembers where they need more help."],
             ["Your Sunday Summary", "One short email: on track, ahead, or needs attention, subject by subject. Add a school report and the plan adapts."],
           ].map(([t, d], i) => (
             <li key={t} className="card" style={{ padding: 28, gap: 12 }}>

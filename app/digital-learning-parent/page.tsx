@@ -85,7 +85,7 @@ export default function DigitalParent() {
         <div className="facts" style={{ gridTemplateColumns: "minmax(160px, max-content) 1fr" }}>
           <dt>Not a replacement</dt><dd>It backs parents up and follows teachers. Parenting and teaching stay human.</dd>
           <dt>Not a screen babysitter</dt><dd>Sessions are short and have a clear end. The goal is a habit, not hours online.</dd>
-          <dt>Not a secret-keeper</dt><dd>For children under 16, parents can read every conversation with Skilluble&apos;s AI guide, Atri.</dd>
+          <dt>Not a secret-keeper</dt><dd>For children under 16, parents can read every conversation with Atri, Lurnable&apos;s AI Coach.</dd>
           <dt>Not &ldquo;digital parenting&rdquo;</dt><dd>
             Digital parenting usually means guiding children&apos;s life online. For that, we recommend{" "}
             <a href="https://parentzone.org.uk/Parenting" rel="noopener">Parent Zone</a>. A Digital Learning Parent is about learning.
